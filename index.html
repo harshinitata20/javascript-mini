@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker with Streaks</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-left">
+                <h1>Habit Tracker</h1>
+                <p id="current-date" class="date-display">Tue, Mar 17</p>
+            </div>
+            <div class="header-right">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                    🌙
+                </button>
+            </div>
+        </header>
+
+        <section class="productivity-panel">
+            <div class="score-header">
+                <h2>Daily Productivity</h2>
+                <span id="score-percentage">0%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <p class="score-text"><span id="completed-count">0</span> / <span id="total-count">0</span> habits completed today</p>
+        </section>
+
+        <main>
+            <div class="add-habit-section">
+                <input type="text" id="habit-input" placeholder="e.g., Drink 2L Water, Read 20 pages" autocomplete="off">
+                <button id="add-habit-btn" class="primary-btn">Add Habit</button>
+            </div>
+
+            <div class="habits-list" id="habits-list">
+            </div>
+            
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">🌱</div>
+                <h3>No habits yet</h3>
+                <p>Add your first habit above to start building your streak!</p>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
